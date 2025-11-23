@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+html, body{
+   height: 100vh;
+   width: 100vw;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    gap: 2rem;
+    height: 100vh;
+    width: 100vw;
+   
+
+   
+    button{
+        padding: 1rem 2rem;
+        background: #000;
+        color: white;
+        border: none;
+        border-radius: 1rem;
+        border: 2px solid white;
+        font-size: 2rem;
+        position: relative;
+        z-index: 999;
+        cursor: pointer;
+    }
+    button:active{
+        scale: 0.95;
+    }
+   
+
+}
